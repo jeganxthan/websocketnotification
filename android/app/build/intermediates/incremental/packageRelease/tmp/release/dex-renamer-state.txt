@@ -1,0 +1,4 @@
+#Tue Aug 25 14:32:23 IST 2026
+base.0=/home/jegan/Desktop/websocketnotification/android/app/build/intermediates/dex/release/minifyReleaseWithR8/classes.dex
+path.0=classes.dex
+renamed.0=classes.dex

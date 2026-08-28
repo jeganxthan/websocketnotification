@@ -1,0 +1,6 @@
+# Add this line to ~/.config/labwc/autostart
+# It starts the notifymirror server as a background task on labwc launch.
+# Make sure the binary is at ~/.local/bin/notifymirror and the token matches
+# the one you configured in the Android app.
+
+notifymirror -secret CHANGE_ME_HERE &

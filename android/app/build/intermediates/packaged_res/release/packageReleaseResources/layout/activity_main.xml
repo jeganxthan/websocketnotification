@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:background="#1A1A2E">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="NotifyMirror"
+            android:textSize="24sp"
+            android:textColor="#E0E0E0"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Phone → Laptop notifications"
+            android:textSize="13sp"
+            android:textColor="#888888"
+            android:layout_marginBottom="32dp" />
+
+        <!-- Status indicator -->
+        <TextView
+            android:id="@+id/tv_status"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Disconnected"
+            android:textSize="16sp"
+            android:textColor="#FF6B6B"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Server IP -->
+        <EditText
+            android:id="@+id/et_host"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Server IP (e.g. 192.168.1.42)"
+            android:inputType="text"
+            android:textColor="#E0E0E0"
+            android:textColorHint="#666666"
+            android:background="#2A2A3E"
+            android:padding="12dp"
+            android:textSize="15sp"
+            android:singleLine="true"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Port -->
+        <EditText
+            android:id="@+id/et_port"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Port (default 8765)"
+            android:inputType="number"
+            android:textColor="#E0E0E0"
+            android:textColorHint="#666666"
+            android:background="#2A2A3E"
+            android:padding="12dp"
+            android:textSize="15sp"
+            android:singleLine="true"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Secret token -->
+        <EditText
+            android:id="@+id/et_secret"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Secret token"
+            android:inputType="textPassword"
+            android:textColor="#E0E0E0"
+            android:textColorHint="#666666"
+            android:background="#2A2A3E"
+            android:padding="12dp"
+            android:textSize="15sp"
+            android:singleLine="true"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Connect / Disconnect -->
+        <Button
+            android:id="@+id/btn_toggle"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="Connect"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#4A6FA5"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btn_test"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Send test notification"
+            android:textSize="14sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#5C8D4A"
+            android:layout_marginBottom="32dp" />
+
+        <!-- Permissions section label -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Required permissions"
+            android:textSize="14sp"
+            android:textColor="#888888"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Notification Listener button -->
+        <Button
+            android:id="@+id/btn_notif_permission"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Enable notification access"
+            android:textSize="14sp"
+            android:textColor="#E0E0E0"
+            android:backgroundTint="#2A2A3E"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Battery optimization button -->
+        <Button
+            android:id="@+id/btn_battery_opt"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Disable battery optimization"
+            android:textSize="14sp"
+            android:textColor="#E0E0E0"
+            android:backgroundTint="#2A2A3E"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Help text -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Make sure the Go server is running on your\nlaptop and both devices are on the same network."
+            android:textSize="12sp"
+            android:textColor="#555555"
+            android:gravity="center"
+            android:lineSpacingExtra="4dp" />
+
+    </LinearLayout>
+</ScrollView>

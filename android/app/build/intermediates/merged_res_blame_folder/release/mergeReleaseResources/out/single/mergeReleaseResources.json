@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.notifymirror.app-release-20:/layout_activity_main.xml.flat",
+        "source": "com.notifymirror.app-main-21:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/home/jegan/.gradle/daemon/8.14.3/com.notifymirror.app-release-20:/layout_activity_main.xml.flat",
+        "source": "/home/jegan/.gradle/daemon/8.14.3/com.notifymirror.app-main-21:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/home/jegan/.gradle/daemon/8.14.3/com.notifymirror.app-release-20:/drawable_ic_launcher.xml.flat",
+        "source": "/home/jegan/.gradle/daemon/8.14.3/com.notifymirror.app-main-21:/drawable/ic_launcher.xml"
+    }
+]

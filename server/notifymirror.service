@@ -1,0 +1,22 @@
+[Unit]
+Description=NotifyMirror — phone notification mirroring server
+After=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/notifymirror -secret CHANGE_ME_HERE
+Environment=WAYLAND_DISPLAY=wayland-0
+Environment=DISPLAY=:0
+Restart=on-failure
+RestartSec=5
+
+# Security hardening — keep RAM low.
+MemoryMax=32M
+CPUQuota=10%
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=%h/.local /tmp
+
+[Install]
+WantedBy=default.target
